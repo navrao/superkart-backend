@@ -1,0 +1,9 @@
+{
+  "name": "SuperKart Backend",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [7860],
+  "postCreateCommand": "docker build -t superkart-backend . && docker run -d -p 7860:7860 superkart-backend"
+}
